@@ -1,0 +1,86 @@
+{
+  "drama": {
+    "pacing": "slow",
+    "avg_shot_duration_s": 6,
+    "scenes_per_minute": 2.5,
+    "music_bpm": 80,
+    "music_prompt_keywords": "orchestral underscore, emotional strings, solo piano, melancholic",
+    "color_grading_ffmpeg": "eq=contrast=1.05:brightness=0.01:saturation=0.85",
+    "transition": "crossfade",
+    "transition_duration_s": 1.0,
+    "lighting_keywords": "natural motivated lighting, low-key for emotional scenes",
+    "camera_keywords": "steady, deliberate movements, slow dolly"
+  },
+  "thriller": {
+    "pacing": "building",
+    "avg_shot_duration_s": 4,
+    "scenes_per_minute": 4,
+    "music_bpm": 115,
+    "music_prompt_keywords": "tense atmospheric, low drones, staccato strings, building tension",
+    "color_grading_ffmpeg": "eq=contrast=1.15:brightness=-0.02:saturation=0.75,colorbalance=rs=-0.1:bs=0.15",
+    "transition": "cut",
+    "transition_duration_s": 0,
+    "lighting_keywords": "low-key, harsh shadows, single source",
+    "camera_keywords": "handheld for tension, steady for control, dutch angle"
+  },
+  "comedy": {
+    "pacing": "quick",
+    "avg_shot_duration_s": 4,
+    "scenes_per_minute": 3.5,
+    "music_bpm": 135,
+    "music_prompt_keywords": "playful upbeat, pizzicato strings, quirky woodwinds",
+    "color_grading_ffmpeg": "eq=contrast=1.05:brightness=0.03:saturation=1.15",
+    "transition": "cut",
+    "transition_duration_s": 0,
+    "lighting_keywords": "high-key, bright, even lighting",
+    "camera_keywords": "static shots, simple pans, quick zoom for punchlines"
+  },
+  "sci-fi": {
+    "pacing": "deliberate",
+    "avg_shot_duration_s": 5,
+    "scenes_per_minute": 3,
+    "music_bpm": 100,
+    "music_prompt_keywords": "electronic atmospheric, synth pads, ethereal textures, futuristic",
+    "color_grading_ffmpeg": "eq=contrast=1.1:saturation=0.9,colorbalance=rs=-0.1:gs=-0.05:bs=0.2",
+    "transition": "dissolve",
+    "transition_duration_s": 0.8,
+    "lighting_keywords": "neon practical lights, volumetric, rim lighting",
+    "camera_keywords": "smooth tracking, crane shots, wide establishing"
+  },
+  "horror": {
+    "pacing": "slow-burst",
+    "avg_shot_duration_s": 5,
+    "scenes_per_minute": 2.5,
+    "music_bpm": 70,
+    "music_prompt_keywords": "dark ambient, dissonant drones, creeping tension, sudden stingers",
+    "color_grading_ffmpeg": "eq=contrast=1.2:brightness=-0.05:saturation=0.6,colorbalance=gs=0.1",
+    "transition": "fade",
+    "transition_duration_s": 1.5,
+    "lighting_keywords": "extreme low-key, single source, deep shadows",
+    "camera_keywords": "slow tracking, POV shots, dutch angles"
+  },
+  "romance": {
+    "pacing": "gentle",
+    "avg_shot_duration_s": 6,
+    "scenes_per_minute": 2.5,
+    "music_bpm": 80,
+    "music_prompt_keywords": "gentle piano, acoustic guitar, soft strings, warm romantic",
+    "color_grading_ffmpeg": "eq=contrast=0.95:brightness=0.03:saturation=1.05,colorbalance=rs=0.1:gs=0.05",
+    "transition": "crossfade",
+    "transition_duration_s": 1.0,
+    "lighting_keywords": "golden hour, soft diffused, backlit, warm",
+    "camera_keywords": "smooth dollies, slow pans, shallow depth of field"
+  },
+  "action": {
+    "pacing": "fast",
+    "avg_shot_duration_s": 3,
+    "scenes_per_minute": 5,
+    "music_bpm": 145,
+    "music_prompt_keywords": "driving percussion, heavy bass, adrenaline, intense",
+    "color_grading_ffmpeg": "eq=contrast=1.2:brightness=0.0:saturation=1.1,colorbalance=rs=0.15:bs=-0.1",
+    "transition": "cut",
+    "transition_duration_s": 0,
+    "lighting_keywords": "dynamic, practical lights, rim lighting, high contrast",
+    "camera_keywords": "handheld, fast tracking, dynamic angles, low angle"
+  }
+}
