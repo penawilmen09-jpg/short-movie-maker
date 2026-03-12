@@ -231,3 +231,12 @@ Issues and PRs welcome. If you produce a film with this skill and find problems,
 ## License
 
 MIT
+
+---
+
+## Keywords
+
+> *For the search engines and the curious humans who find things by typing random words*
+
+AI film production, AI movie maker, text to video, short film generator, AI video pipeline, narrative video AI, character consistency video, automated filmmaking, AI director, video production pipeline, Claude Code video, AI cinema, story to film, factorized video generation
+
