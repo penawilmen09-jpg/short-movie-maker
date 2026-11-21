@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRUTINOVELA AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">🍓 <b>FRUTINOVELA</b> AI <span class="modo" title="Nada se envía a ningún servicio">Modo gratis · sin créditos</span></div>
+  <div class="epsel">
+    <label>Episodio <select id="selEp"></select></label>
+    <button id="btnNuevoEp" class="sec">+ Episodio</button>
+    <button id="btnNuevaTemp" class="sec">+ Temporada</button>
+  </div>
+  <div class="arch">
+    <button id="btnDemo" class="sec">Cargar demo</button>
+    <button id="btnImp" class="sec">Abrir proyecto</button>
+    <button id="btnExp">Guardar proyecto</button>
+    <input type="file" id="fileImp" accept=".json" hidden>
+  </div>
+</header>
+<nav id="tabs">
+  <button data-t="serie">Serie</button>
+  <button data-t="personajes">Personajes</button>
+  <button data-t="historia">Historia</button>
+  <button data-t="escenas">Escenas y prompts</button>
+  <button data-t="storyboard">Storyboard</button>
+  <button data-t="canon">Continuidad</button>
+  <button data-t="exportar">Exportar 9:16</button>
+</nav>
+<main id="vista"></main>
+<div id="toast" role="status"></div>
+<script src="../core/base.js"></script>
+<script src="../core/characters.js"></script>
+<script src="../data/tropos.js"></script>
+<script src="../core/story.js"></script>
+<script src="../core/continuity.js"></script>
+<script src="../core/prompts.js"></script>
+<script src="../core/exporter.js"></script>
+<script src="../data/demo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # Short Movie Maker v2
 
+> 🍓 **Nuevo: FRUTINOVELA AI** — fábrica de telenovelas de frutas (episodios de 60 s, 6 escenas, 9:16) con biblia de personajes, continuidad de serie, prompts para Veo 3 / Flow, storyboard y exportación vertical. **Gratis y sin dependencias:** abre `app/index.html`. Ver [FRUTINOVELA.md](FRUTINOVELA.md). El modo película de abajo sigue intacto.
+
 An end-to-end AI film production pipeline for Claude Code. Generate narrative films from 1 to 25 minutes from a text prompt, with mandatory character consistency via factorized video generation.
 
 ## What It Does

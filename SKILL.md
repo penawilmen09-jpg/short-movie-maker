@@ -5,6 +5,8 @@ description: "End-to-end AI film production pipeline v2. Generate narrative film
 
 # Short Movie Maker v2
 
+> **Modo FRUTINOVELA AI (serie de 60 s, 9:16, español):** si el usuario pide telenovelas de frutas, episodios cortos de 60 segundos, Reels/TikTok verticales, o continuar una serie, **sigue [FRUTINOVELA.md](FRUTINOVELA.md)** en lugar de las fases de película de abajo. Ese modo es gratuito por diseño: genera solo texto/JSON y nunca envía nada a un generador de vídeo sin orden explícita del usuario. Para películas de 1–25 min en 16:9, continúa con este documento sin cambios.
+
 Produce AI films from concept to final cut, from 1-minute shorts to 25-minute productions. This skill orchestrates the full filmmaking pipeline: screenplay writing, character bible creation, anchor frame generation, factorized video synthesis, native audio from video models, music composition, and final assembly with color grading.
 
 **v2 changes (post-investigation):** Mandatory factorized pipeline for ALL character shots, single-agent screenplay writing, prompt templates with 100% attribute inclusion, style bible enforcement, normalize-on-generate, dependency locking, and agent health monitoring.
